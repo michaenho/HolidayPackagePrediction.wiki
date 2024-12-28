@@ -82,7 +82,7 @@ get_top_positive_correlated_features(df, 0.8)
 ```
 The top 20% of features that are positively correlated with ProdTaken are shown below. As we can see, those who are single, own a passport or are executives are more likely to take up the package.
 
-![Plot](/Plots/CorrelatedFeatures.png)
+[[https://github.com/michaenho/HolidayPackagePrediction/blob/main/Plots/PercentageOfProductTaken.png]]
 
 
 Knowing those are the features that are highly correlated with taking up the package, we would like to find out what are the % of customers belonging to those categories actually took up the package.
