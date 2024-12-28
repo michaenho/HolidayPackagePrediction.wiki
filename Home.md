@@ -29,7 +29,7 @@ plt.subplot(2,2,4)
 sns.kdeplot(df.NumberOfTrips, shade = True)
 plt.title('Number Of Trips Distribution')
 ```
-![Plot](/Plots/NormalDistribution.png)
+[[https://github.com/michaenho/HolidayPackagePrediction/blob/main/Plots/NormalDistribution.png]]
 
 We could tell from the plots above that those features have a normal distribution, hence it is appropriate to use their mean values to replace the missing values. For the categorical features with missing values, we use mode to replace them.
 
@@ -82,7 +82,7 @@ get_top_positive_correlated_features(df, 0.8)
 ```
 The top 20% of features that are positively correlated with ProdTaken are shown below. As we can see, those who are single, own a passport or are executives are more likely to take up the package.
 
-[[https://github.com/michaenho/HolidayPackagePrediction/blob/main/Plots/PercentageOfProductTaken.png]]
+[[https://github.com/michaenho/HolidayPackagePrediction/blob/main/Plots/CorrelatedFeatures.png]]
 
 
 Knowing those are the features that are highly correlated with taking up the package, we would like to find out what are the % of customers belonging to those categories actually took up the package.
@@ -113,7 +113,7 @@ As we can observe from the plot, there is imbalance in the dependent variable 'P
 df.ProdTaken.value_counts().plot(kind = 'bar', xlabel='Product Taken', ylabel='Count')
 plt.xticks(rotation = 0, ticks = [0,1], labels = ['No', 'Yes'])
 ```
-![Plot](/Plots/Imbalance.png)
+[[https://github.com/michaenho/HolidayPackagePrediction/blob/main/Plots/Imbalance.png]]
 
 We could resolve this by performing oversampling of the 'Yes' class to ensure the number of 'No' and 'Yes' is the same.
 
