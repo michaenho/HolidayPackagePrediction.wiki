@@ -1,15 +1,3 @@
-## Table of Contents
-
-### 1. [Problem Statement](#1-problem-statement)
-### 2. [Data Collection](#2-data-collection)
-### 3. [Data Cleaning](#3-data-cleaning)
-### 4. [Exploratory Data Analysis](#4-exploratory-data-analysis)
-### 5. [Feature Engineering](#5-feature-engineering)
-### 6. [Model Training and Evaluation](#6-model-training-and-evaluation)
-### 7. [Hyperparameter Tuning](#7-hyperparameter-tuning)
-### 8. [Conclusion](#8-conclusion)
-
-
 ## 1. Problem Statement
 
 "Trips & Travel.Com" observed that 18% of customers purchased packages last year. However, high marketing costs were incurred due to random customer contacts. The goal is to provide recommendations to the marketing team and also build a model to predict the potential customer who is going to purchase the newly introduced Wellness Tourism Package.
